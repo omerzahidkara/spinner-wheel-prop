@@ -1,0 +1,3 @@
+#app { min-height: 100vh; }
+#wheel-area, #controls-panel { min-width: 0; }
+

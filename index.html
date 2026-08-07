@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Custom Wheel</title>
+  </head>
+  <body>
+    <main id="app" aria-label="Custom Wheel">
+      <section id="wheel-area" aria-label="Wheel">
+        <div id="pointer-host" aria-hidden="true"></div>
+        <canvas id="wheel-canvas" aria-label="Prize wheel" role="img"></canvas>
+        <button id="spin-button" type="button" disabled>Spin</button>
+      </section>
+      <section id="controls-panel" aria-label="Wheel entries">
+        <p id="wheel-summary" aria-live="polite"></p>
+        <button id="add-item-button" type="button">Add</button>
+        <div id="item-list"></div>
+      </section>
+      <div id="modal-root"></div>
+      <div id="result-overlay-root"></div>
+      <p id="status-message" aria-live="polite"></p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
+
