@@ -1,3 +1,31 @@
-#wheel-canvas { display: block; max-width: 100%; }
-#pointer-host { position: relative; }
+#wheel-area {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  width: min(100%, 38rem);
+  margin-inline: auto;
+}
 
+#wheel-canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  height: auto;
+  border-radius: 50%;
+  touch-action: manipulation;
+}
+
+#pointer-host {
+  position: absolute;
+  z-index: 1;
+  top: -0.4rem;
+  left: 50%;
+  width: 0;
+  height: 0;
+  transform: translateX(-50%);
+  border-right: 1rem solid transparent;
+  border-left: 1rem solid transparent;
+  border-top: 2.1rem solid #e11d48;
+  filter: drop-shadow(0 2px 0 #111);
+  pointer-events: none;
+}
